@@ -1,0 +1,58 @@
+<mxfile host="Electron" agent="ChatGPT">
+  <diagram id="gold-star-schema" name="GOLD DATA WAREHOUSE">
+    <mxGraphModel dx="1626" dy="928" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;fontColor=#17365D;fontFamily=Arial;fontStyle=1" value="&lt;span&gt;Sales Data Mart | STAR SCHEMA&lt;/span&gt;" vertex="1">
+          <mxGeometry height="45" width="800" x="300" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="products_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#17365D;strokeColor=#17365D;fontColor=#FFFFFF;fontSize=23;fontFamily=Arial;fontStyle=1" value="&lt;span&gt;gold.dim_products&lt;/span&gt;" vertex="1">
+          <mxGeometry height="48" width="275" x="1010" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="products_pk" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#FFF2CC;strokeColor=#D6B656;fontColor=#7F6000;fontSize=23;fontFamily=Arial;fontStyle=1" value="🔑  &lt;span&gt;product_key (PK)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="34" width="275" x="1010" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="products_fields" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;spacingTop=5;fillColor=#FFFFFF;strokeColor=#B7C9E2;fontColor=#17365D;fontSize=23;fontFamily=Arial;fontStyle=1" value="product_id&lt;br&gt;product_number&lt;br&gt;product_name&lt;br&gt;category_id&lt;br&gt;category&lt;br&gt;subcategory&lt;br&gt;maintenance&lt;br&gt;cost&lt;br&gt;product_line&lt;br&gt;start_date" vertex="1">
+          <mxGeometry height="300" width="275" x="1010" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="customers_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#17365D;strokeColor=#17365D;fontColor=#FFFFFF;fontSize=23;fontFamily=Arial;fontStyle=1" value="&lt;span&gt;gold.dim_customers&lt;/span&gt;" vertex="1">
+          <mxGeometry height="48" width="285" x="70" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="customers_pk" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#FFF2CC;strokeColor=#D6B656;fontColor=#7F6000;fontSize=23;fontFamily=Arial;fontStyle=1" value="🔑  &lt;span&gt;customer_key (PK)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="34" width="285" x="70" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="customers_fields" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;spacingTop=5;fillColor=#FFFFFF;strokeColor=#B7C9E2;fontColor=#17365D;fontSize=23;fontFamily=Arial;fontStyle=1" value="customer_id&lt;br&gt;customer_number&lt;br&gt;first_name&lt;br&gt;last_name&lt;br&gt;country&lt;br&gt;marital_status&lt;br&gt;gender&lt;br&gt;birthdate&lt;br&gt;create_date" vertex="1">
+          <mxGeometry height="270" width="285" x="70" y="193" as="geometry" />
+        </mxCell>
+        <mxCell id="sales_header" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#17365D;strokeColor=#17365D;fontColor=#FFFFFF;fontSize=22;fontFamily=Arial;fontStyle=1" value="&lt;span&gt;gold.fact_sales&lt;/span&gt;" vertex="1">
+          <mxGeometry height="48" width="275" x="550" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="sales_fields" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=12;spacingTop=5;fillColor=#FFFFFF;strokeColor=#B7C9E2;fontColor=#17365D;fontSize=22;fontFamily=Arial;fontStyle=1" value="order_number&lt;br&gt;🔑  &lt;span&gt;product_key (FK1)&lt;/span&gt;&lt;br&gt;🔑  &lt;span&gt;customer_key (FK2)&lt;/span&gt;&lt;br&gt;order_date&lt;br&gt;shipping_date&lt;br&gt;due_date&lt;br&gt;sales_amount&lt;br&gt;quantity&lt;br&gt;price&lt;br&gt;dwh_create_date" vertex="1">
+          <mxGeometry height="300" width="275" x="550" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="HoQgU855XEWQC3vZyQ7a-1" edge="1" parent="1" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0.01;entryY=0.307;entryDx=0;entryDy=0;entryPerimeter=0;" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="356" y="174" as="sourcePoint" />
+            <mxPoint x="553" y="236.0999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HoQgU855XEWQC3vZyQ7a-7" edge="1" parent="1" source="products_pk" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1.004;entryY=0.167;entryDx=0;entryDy=0;entryPerimeter=0;" target="sales_fields" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="820" y="184" as="sourcePoint" />
+            <mxPoint x="1017" y="246.0999999999999" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HoQgU855XEWQC3vZyQ7a-9" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;fillColor=#f8cecc;strokeColor=#FF3333;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;font style=&quot;font-size: 23px;&quot;&gt;Sales Calculation&lt;/font&gt;&lt;/h1&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Sales = Quantity * Price&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="230" x="670" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="HoQgU855XEWQC3vZyQ7a-10" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.618;entryY=0.633;entryDx=0;entryDy=0;entryPerimeter=0;" target="sales_fields" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="780" y="510" as="sourcePoint" />
+            <mxPoint x="750" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
